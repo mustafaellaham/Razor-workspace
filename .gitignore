@@ -1,0 +1,24 @@
+# OpenClaw workspace secrets
+*.env
+.env.*
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OpenClaw runtime
+openclaw.json.bak
+restart-sentinel.json
+
+# Temp files
+*.tmp
+*.log

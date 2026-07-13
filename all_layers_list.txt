@@ -1,0 +1,206 @@
+================================================================================
+ALL LAYERS ACROSS ALL GPKG FILES
+================================================================================
+
+Ga-Magowa Zone 2 HLD_REV.0.5.gpkg
+------------------------------------------------------------
+  [VECTOR] Aggregation polygons
+  [VECTOR] Blocks__polygons
+  [VECTOR] Customized poles
+  [VECTOR] Distribution
+  [VECTOR] Distribution __2_
+  [VECTOR] Distribution_joints
+  [VECTOR] Drops
+  [VECTOR] Erven
+  [VECTOR] Feeder
+  [VECTOR] Feeder Aggregation
+  [VECTOR] Non_connectable
+  [VECTOR] Overview_polygonok
+  [VECTOR] Planned_gum_poles_MagowaZ01_
+  [VECTOR] Poles 6m
+  [VECTOR] Poles 7m
+  [VECTOR] Premise data
+  [VECTOR] poles 9m
+
+VR_HHS_MGR_Z01_(MEGORING)_Rev0.04.gpkg
+------------------------------------------------------------
+  [VECTOR] 110mm_Sleeve
+  [VECTOR] Aggregation_Polygons
+  [VECTOR] Block_Polygons
+  [VECTOR] Core Manhole
+  [VECTOR] Core_40mm
+  [VECTOR] Core_Aggregation
+  [VECTOR] Core_Drills
+  [VECTOR] Core_Routing
+  [VECTOR] Distribution
+  [VECTOR] Distribution_Joint
+  [VECTOR] Drops
+  [VECTOR] ERVEN
+  [VECTOR] Existing_Core_AG
+  [VECTOR] Feeder
+  [VECTOR] Feeder_Joint
+  [VECTOR] Link
+  [VECTOR] Link_Joint
+  [VECTOR] Overview_Polygon
+  [VECTOR] Poles
+  [VECTOR] Premise_Data
+  [VECTOR] Splitter_1_8
+  [VECTOR] Streets
+
+VTC_HHS_MGR_Z02_HLD-KML_REV_0.01 (2).gpkg
+------------------------------------------------------------
+  [VECTOR] Aggregation_Polygons
+  [VECTOR] Block_Polygons
+  [VECTOR] Core_Aggregation
+  [VECTOR] Core_Routing
+  [VECTOR] Distribution
+  [VECTOR] Distribution_Joint
+  [VECTOR] Drops
+  [VECTOR] ERVEN
+  [VECTOR] Feeder
+  [VECTOR] Feeder_Joint
+  [VECTOR] Link
+  [VECTOR] Link_Joint
+  [VECTOR] Overview_Polygon
+  [VECTOR] Poles
+  [VECTOR] Premise_Data
+  [VECTOR] Splitter_1_8
+  [VECTOR] Streets
+
+VTL_HHS_GMH_Z01_(Ga-Motholo)_KMZ.gpkg
+------------------------------------------------------------
+  [VECTOR] Aggregation_Polygons
+  [VECTOR] Block_Polygons
+  [VECTOR] Core_Aggregation
+  [VECTOR] Core_Routing
+  [VECTOR] Distribution
+  [VECTOR] Distribution_Joint
+  [VECTOR] Drops
+  [VECTOR] ERVEN
+  [VECTOR] Existing_Poles
+  [VECTOR] Feeder
+  [VECTOR] Feeder_Joint
+  [VECTOR] Link
+  [VECTOR] Link_Joint
+  [VECTOR] Overview_Polygon
+  [VECTOR] Poles
+  [VECTOR] Premise_Data
+  [VECTOR] Splitter_1_8
+  [VECTOR] Streets
+
+VTL_HSS_BDM_Z01 (Badimong)_Rev_0.05.gpkg
+------------------------------------------------------------
+  [VECTOR] Aggregation_Polygons
+  [VECTOR] Block_Polygons
+  [VECTOR] Core_Aggregation
+  [VECTOR] Core_Routing
+  [VECTOR] Distribution
+  [VECTOR] Distribution_Joint
+  [VECTOR] Drops
+  [VECTOR] ERVEN
+  [VECTOR] Feeder
+  [VECTOR] Feeder_Joint
+  [VECTOR] Link
+  [VECTOR] Link_Joint
+  [VECTOR] Overview_Polygon
+  [VECTOR] POP
+  [VECTOR] Poles
+  [VECTOR] Premise_Data
+  [VECTOR] Splitter_1_8
+  [VECTOR] Streets
+
+VTL_HSS_MKK_Z01 (Makeketela)_Rev_0.03.gpkg
+------------------------------------------------------------
+  [VECTOR] Aggregation_Polygons
+  [VECTOR] Block_Polygons
+  [VECTOR] Core_Aggregation
+  [VECTOR] Core_Routing
+  [VECTOR] Distribution
+  [VECTOR] Distribution_Joint
+  [VECTOR] Drops
+  [VECTOR] ERVEN
+  [VECTOR] Feeder
+  [VECTOR] Feeder_Joint
+  [VECTOR] Link
+  [VECTOR] Link_Joint
+  [VECTOR] Non_Connectables
+  [VECTOR] Overview_Polygon
+  [VECTOR] Poles
+  [VECTOR] Premise_Data
+  [VECTOR] Splitter_1_8
+  [VECTOR] Streets
+
+VTN_HHS_GMGZ1_(Ga-Magowa Zone 1)HLD_REV.0.6.gpkg
+------------------------------------------------------------
+  [VECTOR] 6m Pole
+  [VECTOR] 7m Pole
+  [VECTOR] 9m Pole
+  [VECTOR] AG Polygon
+  [VECTOR] Blocks Polygon
+  [VECTOR] Core Route
+  [VECTOR] Distribution Cable
+  [VECTOR] Distribution joints
+  [VECTOR] Drops1
+  [VECTOR] Erven1
+  [VECTOR] Feeder Cables
+  [VECTOR] Link AG
+  [VECTOR] Link Cable
+  [VECTOR] Overview Poly1
+  [VECTOR] Premise data
+  [VECTOR] feeder agg OK
+
+VTN_HHS_MKYZ1_(Makanye Zone 1)_REV.0.7.gpkg
+------------------------------------------------------------
+  [VECTOR] Aggregation_polygons
+  [VECTOR] Block_polygons
+  [VECTOR] Distribution
+  [VECTOR] Distributions_joints
+  [VECTOR] Drops
+  [VECTOR] Erven
+  [VECTOR] Feeder
+  [VECTOR] Feeder_aggregation
+  [VECTOR] Link_Aggregation
+  [VECTOR] New Gum poles
+  [VECTOR] Premise data
+  [VECTOR] core_cable
+  [VECTOR] core_poles_9
+  [VECTOR] customized_poles
+  [VECTOR] links
+  [VECTOR] non_connectable
+  [VECTOR] overview_polygon
+
+all DC with No poles passing.gpkg
+------------------------------------------------------------
+  [VECTOR] all_dc_with_no_poles_passing
+
+all DC.gpkg
+------------------------------------------------------------
+  [VECTOR] all_dc
+
+all poles.gpkg
+------------------------------------------------------------
+  [VECTOR] all_poles
+
+all_Distribution_active.gpkg
+------------------------------------------------------------
+  [VECTOR] all_Distribution
+
+all_Distribution_active2.gpkg
+------------------------------------------------------------
+  [VECTOR] all_Distribution_active
+
+all_Distribution_joints_merged.gpkg
+------------------------------------------------------------
+  [VECTOR] all Distribution joints
+
+all_Distribution_merged.gpkg
+------------------------------------------------------------
+  [VECTOR] all_Distribution_active
+
+all_poles.gpkg
+------------------------------------------------------------
+  [VECTOR] all_poles
+
+================================================================================
+Total .gpkg files: 16
+Total layers: 151
