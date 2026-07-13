@@ -59,3 +59,46 @@ When I create a GeoPackage file from merged layers, the user has a specific work
 ## Created Files
 - `all_Distribution_active.gpkg` — merged 9 Distribution line layers, 3,076 features (internal layer name: `all_Distribution_active`)
   - If locked by QGIS, use `all_Distribution_merged.gpkg` instead — same content, same internal name
+
+---
+
+## GitHub Setup — 2026-07-13
+
+### Repo
+- **URL:** https://github.com/mustafaellaham/Razor-workspace
+- **Branch:** `main`
+- **First commit:** `9f556b3` — "Initial commit: workspace setup" (106 files)
+
+### Git Config
+- **User name:** `Mlaham`
+- **Email:** `mustafaellaham@gmail.com`
+
+### Git Location
+- **Install path:** `C:\Program Files\Git\`
+- **Added to PATH:** Yes (requires PowerShell restart to use bare `git` command)
+
+### Notes
+- GitHub no longer accepts plain passwords for git operations; uses cached credentials or Personal Access Tokens
+- Push succeeded via cached Windows credentials (no manual auth needed)
+- User understands: Git saves snapshots, not file copies — every commit is a separate version stored in `.git/`
+- User knows the update workflow: edit → `git add -A` → `git commit -m "message"` → `git push`
+
+---
+
+## GitHub — QGIS Plugins Repo — 2026-07-13
+
+### Repo
+- **URL:** https://github.com/mustafaellaham/qgis-plugins
+- **Branch:** `main`
+- **Source path:** `C:\VUMATEL drive\automation tools\github`
+- **Plugins included:**
+  - `claw_monitor`
+  - `ftth_auto_bom`
+  - `ftth_labeler_v8.6.19`
+  - `kimi_qgis_bridge_v5_1_ADVANCED`
+  - `kmz_converter`
+  - `precon_cable_optimizer`
+
+### Versioning
+- QGIS plugin versions are defined in each plugin's `metadata.txt` (e.g., `version=1.1`)
+- Bump version number there when releasing a new version
