@@ -1,6 +1,19 @@
+---
+name: kimi-claw-qgis-skill
+description: QGIS FTTH network preparation, validation, and automation. Use when the user asks about QGIS workflows, snapping, merging layers, topology validation, layer management, GeoPackage creation, FTTH network design, cable sizing, splitter ratios, BOQ generation, or any PyQGIS scripting task. Covers layer naming conventions, CRS checks, snapping workflows, topology checker rules, attribute validation, geometry checks, and plugin preparation (Labeler, Splicing Plan, BOM).
+---
+
 # Claw QGIS Skill — FTTH Network Preparation & Validation
-# For Mustafa M M Ellaham — Standard Workflow
-# Last updated: 2026-07-08
+
+For Mustafa M M Ellaham — Standard Workflow
+Last updated: 2026-07-08
+
+## Skill References
+
+- **FTTH domain knowledge & patterns**: See [references/ftth_patterns.md](references/ftth_patterns.md) for splitter ratios, cable sizing, naming conventions, BOQ materials, snap rules, styling standards, and common workflows.
+- **PyQGIS API reference**: See [references/qgis_api_reference.md](references/qgis_api_reference.md) for complete PyQGIS API knowledge base and code generation patterns.
+- **Skill metadata & architecture**: See [references/root.md](references/root.md) for skill overview, dynamic code generation approach, and file purposes.
+- **Executable scripts**: See [scripts/call.py](scripts/call.py) for the entry point — reasoning, code generation, and execution handler.
 
 ---
 

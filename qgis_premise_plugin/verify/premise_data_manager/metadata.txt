@@ -1,0 +1,35 @@
+# This file contains plugin metadata
+# Mandatory items:
+
+[general]
+name=Premise Data Manager
+qgisMinimumVersion=3.28
+description=Manage premise data with auto-fill spatial joins, product type upload, and Google Plus Code generation
+version=1.0
+author=Mustafa M M Elaham
+email=mustafaellaham@gmail.com
+
+about=Premise Data Manager plugin for FTTH network design. Auto-fills Aggregation, Block, Geolocation, Latitude, Longitude, Google Plus Code from spatial data. Supports user-uploaded product types (Vuma Reach, Vuma School, Vuma Church, Vuma Clinic), installation types, and address fields with "not available" checkboxes.
+
+tags=premise,ftth,geolocation,google plus code,spatial join,vuma
+
+homepage=https://github.com/mustafaellaham/qgis-plugins
+tracker=https://github.com/mustafaellaham/qgis-plugins/issues
+repository=https://github.com/mustafaellaham/qgis-plugins
+
+category=Plugins
+icon=icon.png
+
+# Experimental flag
+experimental=False
+
+# Deprecated flag (applies to the whole plugin, not just a single version)
+deprecated=False
+
+# Since QGIS 3.8, a comma separated list of plugins to be installed
+# (or upgraded) can be specified.
+# Check the documentation for more information.
+# plugin_dependencies=
+
+# If the plugin can run on QGIS Server.
+server=False

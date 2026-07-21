@@ -1,0 +1,61 @@
+================================================================================
+FTTH FILTER LOGIC DIAGRAM — TEXT REPRESENTATION
+================================================================================
+
+
+                    ┌──────────────────────────────────────────────┐
+                    │                    B002                        │
+                    │                                                │
+   ┌───┐            │    1     2     3     4                         │
+   │   │────────────┼────●─────●─────●─────●                         │
+   │   │            │           │                                    │
+   └───┘            │           │                                    │
+                    │           │                                    │
+                    │           │                                    │
+                    │           │                                    │
+                    │           └──────────────────────┐             │
+                    │                                  │             │
+                    │                                  ▼             │
+                    │                           "DC for B003"        │
+                    │                                                │
+                    │   filter should show only DC 1,2,3           │
+                    │   and 4 belong only to B002                    │
+                    └──────────────────────────────────────────────┘
+
+
+                              "DC for B003"
+
+                    "the nDC just pass through B002
+                     filter should not show"
+
+
+================================================================================
+DESCRIPTION (for AgenticGIS):
+================================================================================
+
+- A main horizontal line runs left-to-right with 4 Distribution Centers (DCs):
+  DC 1, DC 2, DC 3, DC 4.
+
+- A vertical drop-off branches DOWN from DC 2.
+  → This drop-off is labeled "DC for B003".
+  → This DC belongs to B003, NOT to B002.
+
+- A rectangular BOUNDING BOX labeled "B002" encloses DC 1, DC 2, DC 3, and DC 4.
+
+- FILTER REQUIREMENTS:
+  1. The B002 filter should show ONLY DC 1, DC 2, and DC 3.
+  2. DC 4 belongs ONLY to B002 (it should remain in the B002 result).
+  3. The "DC for B003" (the drop-off from DC 2) is PASSING THROUGH B002
+     but belongs to B003. It should NOT appear in the B002 filter results.
+  4. The nDC (non-DC / drop-off from DC 2) just passes through B002.
+     The B002 filter should NOT show this nDC.
+
+================================================================================
+SUMMARY RULE:
+================================================================================
+
+B002 filter shows: DC 1, DC 2, DC 3, DC 4
+B002 filter HIDES:  The drop-off / nDC from DC 2 going to B003
+
+The DC that branches to B003 is NOT part of B002 — it merely passes through.
+================================================================================

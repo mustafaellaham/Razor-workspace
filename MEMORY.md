@@ -41,10 +41,18 @@ When I create a GeoPackage file from merged layers, the user has a specific work
 
 ---
 
+## NVMe Drive Migration — 2026-07-21
+- Old `C:\VUMATEL drive` moved to `D:\` (1TB NVMe)
+- QGIS projects now under `D:\QGIS All\`
+- GitHub repos now under `D:\my Github\`
+- Planning docs now under `D:\all planning Huawei Vumatel drive\`
+
 ---
 
 ## Project: "all zones s35"
-- Path: `C:\VUMATEL drive\all sites QGIS\all zones  CRC35\New all zones s35\New all zones s35\all zones s35.qgz`
+- **Original path (deprecated):** `C:\VUMATEL drive\all sites QGIS\all zones  CRC35\New all zones s35\New all zones s35\all zones s35.qgz`
+- **Current path:** `D:\QGIS All\qgis_proj\all zones s35.qgs`
+- **Latest version:** `D:\QGIS All\all_zones_s35_9_7\all zones s35_9_7.qgs`
 - CRS: EPSG:32735
 - Groups (renamed to short format):
   - MGR_Z01
@@ -90,7 +98,7 @@ When I create a GeoPackage file from merged layers, the user has a specific work
 ### Repo
 - **URL:** https://github.com/mustafaellaham/qgis-plugins
 - **Branch:** `main`
-- **Source path:** `C:\VUMATEL drive\automation tools\github`
+- **Source path:** `D:\my Github\qgis-plugins`
 - **Plugins included:**
   - `claw_monitor`
   - `ftth_auto_bom`
