@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 13px system-ui, sans-serif; width: 340px; margin: 0; padding: 12px; color: #1f2937; }
+    h1 { font-size: 15px; margin: 0 0 8px; }
+    h2 { font-size: 12px; text-transform: uppercase; color: #6b7280; margin: 14px 0 6px; }
+    .site { font-weight: 600; word-break: break-all; }
+    button { font: inherit; padding: 6px 10px; border-radius: 6px; border: 1px solid #d1d5db; background: #fff; cursor: pointer; }
+    button.primary { background: #16a34a; color: #fff; border-color: #16a34a; }
+    button.danger { background: #dc2626; color: #fff; border-color: #dc2626; }
+    button.small { padding: 2px 6px; font-size: 11px; }
+    ul { list-style: none; padding: 0; margin: 0; max-height: 170px; overflow: auto; }
+    li { display: flex; gap: 6px; align-items: center; justify-content: space-between; padding: 4px 0; border-bottom: 1px solid #f3f4f6; }
+    li span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+    .muted { color: #6b7280; }
+    label { display: block; margin: 4px 0; }
+    textarea { width: 100%; box-sizing: border-box; height: 54px; font: 12px monospace; }
+  </style>
+</head>
+<body>
+  <h1>Download Guard</h1>
+  <div>Site: <span class="site" id="site">-</span></div>
+  <div style="margin-top:8px"><button id="toggle">…</button></div>
+
+  <h2>Download links found on this page</h2>
+  <ul id="links"><li class="muted">Turn protection on, then reload the page.</li></ul>
+
+  <h2>Recently blocked</h2>
+  <ul id="log"><li class="muted">Nothing yet.</li></ul>
+
+  <h2>Settings</h2>
+  <label><input type="checkbox" id="closePopups"> Close pop-up ad tabs</label>
+  <label><input type="checkbox" id="blockRedirects"> Undo ad redirects (auto "Back")</label>
+  <div class="muted">Extra allowed domains (one per line). Add a file host here if your real download opens on another domain:</div>
+  <textarea id="allow"></textarea>
+  <button id="saveAllow" class="small">Save allowed domains</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
